@@ -8,6 +8,8 @@ See https://tmrautomation.myshopify.com/ for products
 
 [Connecting to the Raspberry Pi](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-to-the-Raspberry-Pi)
 
+[Connecting via an MQTT app](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Controlling-an-LED-via-an-MQTT-app)
+
 # Expanding your network:
 
 Each node is marked with a unique NodeID. Simply let us know which NodeIDs are active on your network, and we can create additional nodes to suit your needs.
