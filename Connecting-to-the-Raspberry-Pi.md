@@ -1,7 +1,7 @@
 # Connecting to the Raspberry Pi
 1. The Raspberry Pi will require some configuration to connect to your wifi, or you can plug it in via a LAN cable.
-2. For configuration, a USB keyboard is required. The default username is `pi` and the default password is `raspberry`
-3. For Wifi, run `sudo raspi-config` from the command line, choose "System Options" and "Wireless LAN", enter your WiFi info
+2. For configuration, a keyboard and mouse are required.
+3. Once booted up and plugged into a monitor or TV, the RPi setup wizard will appear, where you can set up your WiFi connection.
 4. Once complete, you should be able to connect to your Raspberry Pi by directing your browser to http://RPi4:1880/ui
 5. If that doesn't work, your router might not support hostnames. You can get the IP address of the RPi by running `ifconfig` from the command line:
  
