@@ -10,7 +10,7 @@
 6. Once the IP address has been identified, you can connect via http://your-IP-here:1880/ui
 7. The RPi Node-Red interface will display the current temperature and humidity on a chart:
 
- ![Temp Humidity](https://user-images.githubusercontent.com/2610460/186566156-c216e617-96fa-4550-bf92-21a3446b6abe.jpg)
+![NodeRedScreen](https://user-images.githubusercontent.com/2610460/187071518-2b5f6207-a0d5-4d19-b75f-84f8251d6926.jpg)
 
 8. The RGB LED can be adjusted, both color and brightness by clicking on a color palette and moving a slider for brightness
 
