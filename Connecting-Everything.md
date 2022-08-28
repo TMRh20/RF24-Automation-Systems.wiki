@@ -23,5 +23,5 @@ a: Connect the **VCC** pin to **5v**
 
 b: Connect the **DIN** pin to **pin 5**
 
-C: Connect the **GND** ping to **GND**
+C: Connect the **GND** pin to **GND**
 
