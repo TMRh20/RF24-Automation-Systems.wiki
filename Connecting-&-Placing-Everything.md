@@ -1,10 +1,12 @@
 # Placing your Devices
 
-The kits come with two high powered radio modules with a large antenna attached. These radios can communicate from about 500m-1000m, so your device(s) using these radios can be placed quite a distance away from the master node that also uses one of these radios. If additional nodes with shorter range radios are placed in close proximity to the device(s) with the larger radio attached, they will still be operational due to the mesh networking capabilities of the radio system. Even though they are too far away to communicate directly with the controller (RPi), they will 'attach' to the longer range node, and communicate through it.
+Sensors can be placed quite a long distance away from the Raspberry Pi. The sensor nodes with the large antenna have quite a good range, and nodes with smaller radios can be placed in close proximity to them. They will still connect, due to the mesh networking capabilities of the radio system. Even though they may be too far away to communicate directly with the controller (RPi), they will 'attach' to the longer range node, and communicate through it.
 
 **1. Connecting the radios:**
 
-  Scroll down at https://nrf24.github.io/RF24/ to see the pin connection diagram for connecting the radios
+  Scroll down at https://nrf24.github.io/RF24/ to see the pin connection diagram for connecting the radios.
+
+  The larger radios should be plugged into the power modules, and the pins connected per the labels. The VCC pin should connect to a 5v source.
 
 **2. Connecting the devices:**
   
