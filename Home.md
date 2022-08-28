@@ -8,7 +8,7 @@ The automation systems are based on open source hardware and software, enabling 
 
 # Getting Started with the Home Automation Kit:
 
-[Connecting and Placing Everything](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-Everything)
+[Connecting and Placing Everything](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-&-Placing-Everything)
 
 [Connecting to the Raspberry Pi](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-to-the-Raspberry-Pi)
 
