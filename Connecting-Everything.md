@@ -17,3 +17,11 @@ c: Connect the **GND** pin to **GND**
 
 **RGB LED ring light:**
 
+![LEDBack](https://user-images.githubusercontent.com/2610460/187070205-6c5e489b-4028-4718-8604-2b89d5e2a326.jpg)
+
+a: Connect the **VCC** pin to **5v**
+
+b: Connect the **DIN** pin to **pin 5**
+
+C: Connect the **GND** ping to **GND**
+
