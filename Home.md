@@ -2,9 +2,13 @@
 
 See https://tmrautomation.myshopify.com/ for products
 
+# Overview
+
+The automation systems are based on open source hardware and software, enabling users to create their own devices from scratch, or purchase pre-configured devices from the online store. The system is based on Raspberry Pi, Arduino, Node-Red and the RF24 Radio Communication Stack by TMRh20. Depending on the radios used, individual nodes can be up to 500-1000m away from the controller (RPi) and the range extends even further when multiple nodes are used, due to the mesh capabilities of the system. 
+
 # Getting Started with the Home Automation Kit:
 
-[Connecting Everything](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-Everything)
+[Connecting and Placing Everything](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-Everything)
 
 [Connecting to the Raspberry Pi](https://github.com/TMRh20/RF24-Automation-Systems/wiki/Connecting-to-the-Raspberry-Pi)
 
