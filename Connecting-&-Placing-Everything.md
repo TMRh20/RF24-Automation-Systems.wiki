@@ -14,7 +14,7 @@ Sensors can be placed quite a long distance away from the Raspberry Pi. The sens
 
 ![DHT22-PinOut](https://user-images.githubusercontent.com/2610460/186993979-1662ce12-35d3-4ad4-bd32-f3511e1f56d4.png)
 
-a: Connect the **VCC** pin to **5v**
+a: Connect the **VCC** pin to **5v** or **3.3v**
 
 b: Connect the **DATA** pin to **pin 6**
 
