@@ -20,7 +20,7 @@ Each node is marked with a unique NodeID. Simply let us know which NodeIDs are a
 
 # Customizing your interface via Node-Red
 
-Instead of browsing to http://RPi4:1880/ui point your browser at http://RPi4:1880 for the administration interface of Node-Red. From here, you can customize your interface and how it functions.
+Instead of browsing to http://RPi4:1880/ui point your browser at http://RPi4:1880 for the administration interface of Node-Red. From here, you can customize your interface and how it functions. One of the first things to do is give intuitive names to your devices. ie: Instead of LED25, you can rename your device "Hallway LED' etc.
 
 # Creating your own devices:
 
