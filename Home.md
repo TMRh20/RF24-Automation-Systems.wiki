@@ -16,7 +16,18 @@ The automation systems are based on open source hardware and software, enabling 
 
 # Expanding your network:
 
-Each node is marked with a unique NodeID. Simply let us know which NodeIDs are active on your network, and we can create additional nodes to suit your needs.
+Each node is marked with a unique NodeID. When adding additional devices, you need to access the Node-Red admin interface ( http://RPi4:1880 ) and enable the device.
+
+1. Double click the item to be enabled:
+
+![image](https://user-images.githubusercontent.com/2610460/189884365-b0cad6f5-6042-4150-a212-760a9af8b01c.png)
+
+2. Click the 'Disabled' button to enable it.
+
+![image](https://user-images.githubusercontent.com/2610460/189884622-0275e156-8206-485f-ab4d-d13dfc040759.png)
+
+
+To expand your network, simply let us know which NodeIDs are active on your network, and we can create additional nodes to suit your needs. It is easy to add your own devices as well. Just check out the RF24Ethernet library examples.
 
 # Customizing your interface via Node-Red
 
