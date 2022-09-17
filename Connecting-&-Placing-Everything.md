@@ -1,12 +1,15 @@
 # Placing your Devices
 
-Sensors can be placed quite a long distance away from the Raspberry Pi. The sensor nodes with the large antenna have quite a good range, and nodes with smaller radios can be placed in close proximity to them. They will still connect, due to the mesh networking capabilities of the radio system. Even though they may be too far away to communicate directly with the controller (RPi), they will 'attach' to the longer range node, and communicate through it.
+Sensors can be placed quite a long distance away from the Raspberry Pi. 
 
+The sensor nodes with the large antenna have quite a good range, and nodes with smaller radios can be placed in close proximity to them. They will still connect, due to the mesh networking capabilities of the radio system. 
+
+Even though they may be too far away to communicate directly with the controller (RPi), they will 'attach' to the longer range node, and communicate through it.
+    
+    
 **1. Connecting the radios:**
 
-  Scroll down at https://nrf24.github.io/RF24/ to see the pin connection diagram for connecting the radios.
-
-  The larger radios should be plugged into the power modules, and the pins connected per the labels. The VCC pin should connect to a 5v source.
+  The radio port on the shield is labelled. Plug the radio in with the antenna away from the board.
 
 **2. Connecting the devices:**
   
@@ -14,22 +17,23 @@ Sensors can be placed quite a long distance away from the Raspberry Pi. The sens
 
 ![DHT22-PinOut](https://user-images.githubusercontent.com/2610460/186993979-1662ce12-35d3-4ad4-bd32-f3511e1f56d4.png)
 
-a: Connect the **VCC** pin to **5v** or **3.3v**
-
-b: Connect the **DATA** pin to **pin 6**
-
-c: Connect the **GND** pin to **GND**
+The Temperature/Humidity sensor port on the shield is labelled. Plug the sensor in facing outward.
 
 **RGB LED ring light:**
 
 ![LEDBack](https://user-images.githubusercontent.com/2610460/187070205-6c5e489b-4028-4718-8604-2b89d5e2a326.jpg)
 
+The LED port on the shield is labelled, plug the LED in facing outward. Connecting wires are pre-soldered onto the LED ring.
+
 a: Connect the **VCC** pin to **5v**
 
-b: Connect the **DIN** pin to **pin 5**
+b: Connect the **DIN** pin to **OUT**
 
 C: Connect the **GND** pin to **GND**
 
+**Motion Sensor**
 
+![image](https://user-images.githubusercontent.com/2610460/190857773-ea7b1b7f-2a08-4aad-bdc9-7fdd4c7fce28.png)
 
+The motion sensor port is labelled on the shield, plug the sensor in facing outward.
 
