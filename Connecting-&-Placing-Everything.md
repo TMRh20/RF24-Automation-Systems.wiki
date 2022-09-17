@@ -27,7 +27,7 @@ The LED port on the shield is labelled, plug the LED in facing outward. Connecti
 
 a: Connect the **VCC** pin to **5v**
 
-b: Connect the **DIN** pin to **OUT**
+b: Connect the **DIN** pin on the LED to **OUT** on the shield
 
 C: Connect the **GND** pin to **GND**
 
