@@ -31,7 +31,7 @@ To expand your network, simply let us know which NodeIDs are active on your netw
 
 # Customizing your interface via Node-Red
 
-Instead of browsing to http://RPi4:1880/ui point your browser at http://RPi4:1880 for the administration interface of Node-Red. From here, you can customize your interface and how it functions. One of the first things to do is give intuitive names to your devices. ie: Instead of LED25, you can rename your device "Hallway LED' etc.
+Instead of browsing to http://RPi4:1880/ui point your browser at http://RPi4:1880 for the administration interface of Node-Red. From here, you can customize your interface and how it functions. One of the first things to do is give intuitive names to your devices. ie: Instead of LED25, you can rename your device "Hallway LED' etc. You can also customize the dashboard completely, adding gauges, adjusting the charts, and so on.
 
 # Creating your own devices:
 
