@@ -5,7 +5,9 @@ Sensors can be placed quite a long distance away from the Raspberry Pi.
 The sensor nodes with the large antenna have quite a good range, and nodes with smaller radios can be placed in close proximity to them. They will still connect, due to the mesh networking capabilities of the radio system. 
 
 Even though they may be too far away to communicate directly with the controller (RPi), they will 'attach' to the longer range node, and communicate through it.
-    
+
+The picture below shows the Arduino shield with PIR sensor, LED and radio connnected:
+<img src="https://user-images.githubusercontent.com/2610460/193000970-6a1c6d0b-0ba3-4c17-8c8b-8a6cf52310ca.jpeg" width="700" height="500">
     
 **1. Connecting the radios:**
 
