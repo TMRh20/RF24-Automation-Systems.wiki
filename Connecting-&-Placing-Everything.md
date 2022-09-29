@@ -8,10 +8,16 @@ Even though they may be too far away to communicate directly with the controller
 
 The picture below shows the Arduino shield with PIR sensor, LED and radio connnected:
 <img src="https://user-images.githubusercontent.com/2610460/193000970-6a1c6d0b-0ba3-4c17-8c8b-8a6cf52310ca.jpeg" width="700" height="500">
+
+The Raspberry Pi shield is installed per the below picture:
+
+<img src="https://user-images.githubusercontent.com/2610460/193015892-f3e18e78-cd16-4df6-8738-843fadcec4c3.jpeg" width="700" height="500">
     
 **1. Connecting the radios:**
 
-  The radio port on the shield is labelled. Plug the radio in with the antenna away from the board.
+  The radio port on the Arduino shield is labelled. Plug the radio in with the antenna away from the board.
+  
+  On the Raspberry Pi, plug the radio in with the antenna toward the inside of the case.
 
 **2. Connecting the devices:**
   
